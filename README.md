@@ -22,7 +22,7 @@ Then visit: [http://localhost:8080](http://localhost:8080)
 
 ---
 
-## ☁️ Deploy to Google Cloud Run
+##  Deploy to Google Cloud Run
 
 Deploy directly from source to Cloud Run in one command (no Dockerfile or npm build step required):
 
