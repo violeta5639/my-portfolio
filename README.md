@@ -6,7 +6,7 @@ Built with clean, semantic HTML5, modern CSS3, and JavaScript with zero external
 
 ---
 
-## 🚀 Quick Start (Local Preview)
+## Quick Start (Local Preview)
 
 ### Option 1: Direct File Preview (Zero Tools Required)
 Simply double-click `index.html` or open it in any web browser. Everything (styles, scripts, images) is self-contained.
@@ -42,7 +42,7 @@ Google Cloud Run will automatically detect `package.json` with Node.js and run `
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 my-Portfolio/
@@ -59,7 +59,7 @@ my-Portfolio/
 
 ---
 
-## ✨ Features
+## Features
 
 - **Typography & Layout Rhythm**: Modern typography, dual-tone split headlines, floating glassmorphism navbar, and subtle grid alignment inspired by modern design standards.
 - **Hero & Profile Card**: Interactive 3D tilt portrait card with status badges, direct links to LinkedIn, email, and phone.
