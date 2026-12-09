@@ -42,7 +42,7 @@ Google Cloud Run will automatically detect `package.json` with Node.js and run `
 
 ---
 
-##  Project Structure
+## Project Structure
 
 ```
 my-Portfolio/
