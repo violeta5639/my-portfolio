@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Violeta Sánchez // AI Engineering &amp; Software Systems</title>
+  <meta name="description" content="Portfolio of Violeta Sánchez — Artificial Intelligence Engineering Student at URJC. Machine Learning, Computer Vision, NLP, and International Operations Leadership.">
+  <meta name="author" content="Violeta Sánchez">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23090d16'/><path d='M25 75 L50 25 L75 75' stroke='%238b5cf6' stroke-width='10' fill='none' stroke-linejoin='round'/><circle cx='50' cy='25' r='8' fill='%2306b6d4'/></svg>">
+</head>
+<body>
+
+  <!-- Tech Grid Background & Interactive Neural Canvas -->
+  <div class="tech-grid-bg" aria-hidden="true"></div>
+  <canvas id="neural-canvas" class="neural-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Cyber Lighting -->
+  <div class="cyber-glow glow-primary" aria-hidden="true"></div>
+  <div class="cyber-glow glow-secondary" aria-hidden="true"></div>
+
+  <!-- Terminal Toast -->
+  <div id="toast" class="terminal-toast" role="status" aria-live="polite">
+    <span class="prompt-symbol">$</span>
+    <span id="toast-message">EMAIL_COPIED_TO_CLIPBOARD</span>
+    <span class="cursor-blink">_</span>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="header">
+    <div class="wrap nav-wrap">
+      <a href="#top" class="nav-brand">
+        <span class="brand-monogram">VS</span>
+        <span class="brand-name">Violeta Sánchez</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Main Navigation">
+        <span class="nav-slider" id="nav-slider"></span>
+        <a href="#about" class="nav-link" data-i18n="nav_about">About</a>
+        <a href="#experience" class="nav-link" data-i18n="nav_experience">Experience</a>
+        <a href="#projects" class="nav-link" data-i18n="nav_work">Projects</a>
+        <a href="#playground" class="nav-link" data-i18n="nav_lab">AI Lab</a>
+        <a href="#skills" class="nav-link" data-i18n="nav_stack">Skills</a>
+        <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" id="lang-switcher" role="group" aria-label="Language selection">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <span class="lang-divider">/</span>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+
+        <button class="nav-email-btn" id="quick-copy-email" data-email="violetaolivencia@gmail.com" type="button" title="Copy email address" aria-label="Copy email address">
+          <svg viewBox="0 0 24 24" class="nav-btn-icon" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+          <span data-i18n="btn_copy_email">Copy Email</span>
+        </button>
+
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="wrap hero-grid">
+        
+        <div class="hero-copy">
+          <div class="hud-pill">
+            <span class="hud-pulse"></span>
+            <span class="hud-code" data-i18n="hero_status">Available for AI Engineering Internships &amp; Projects</span>
+          </div>
+
+          <h1 class="hero-headline" data-i18n="hero_headline">
+            Engineering intelligent systems,<br>
+            <span class="tech-gradient">leading teams &amp; bridging code with real-world impact.</span>
+          </h1>
+
+          <p class="hero-subtext" data-i18n="hero_subtext">
+            Hi, I'm <strong class="text-highlight">Violeta Sánchez</strong>. I'm an <strong>Artificial Intelligence Engineering student</strong> at Rey Juan Carlos University in Madrid. I specialize in Machine Learning, Computer Vision, and NLP, backed by international leadership experience across Canada and the US.
+          </p>
+
+          <div class="tech-spec-row">
+            <div class="spec-pill">
+              <span class="spec-k" data-i18n="spec_lang">LANGUAGES:</span>
+              <span class="spec-v">Python, C++, Java, SQL</span>
+            </div>
+            <div class="spec-pill">
+              <span class="spec-k" data-i18n="spec_core">CORE:</span>
+              <span class="spec-v">ML, CV, NLP, Heuristics</span>
+            </div>
+            <div class="spec-pill">
+              <span class="spec-k" data-i18n="spec_intl">INTL:</span>
+              <span class="spec-v">Toronto &middot; Vancouver &middot; NYC</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-cyber">
+              <svg viewBox="0 0 24 24" class="btn-svg" fill="none" stroke="currentColor" stroke-width="2"><polyline points="7 13 12 18 17 13"></polyline><polyline points="7 6 12 11 17 6"></polyline></svg>
+              <span data-i18n="hero_btn_projects">Explore Projects</span>
+            </a>
+            <a href="https://www.linkedin.com/in/violetasanchezolivencia/" target="_blank" rel="noopener noreferrer" class="btn btn-tech-ghost">
+              <svg viewBox="0 0 24 24" class="btn-svg" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              <span data-i18n="hero_btn_linkedin">LinkedIn Network</span>
+              <span class="arrow-up-right">&nearr;</span>
+            </a>
+            <a href="#playground" class="btn btn-lab-tag">
+              <span class="lab-dot"></span>
+              <span data-i18n="hero_btn_lab">Try Live AI Demo</span>
+            </a>
+          </div>
+
+          <div class="telemetry-bar">
+            <div class="telem-block">
+              <span class="telem-number">94.2%</span>
+              <span class="telem-label" data-i18n="telem_cv">CV MODEL ACCURACY</span>
+            </div>
+            <div class="telem-divider"></div>
+            <div class="telem-block">
+              <span class="telem-number">&lt;25ms</span>
+              <span class="telem-label" data-i18n="telem_nlp">NLP INFERENCE LATENCY</span>
+            </div>
+            <div class="telem-divider"></div>
+            <div class="telem-block">
+              <span class="telem-number">C1</span>
+              <span class="telem-label" data-i18n="telem_eng">CERTIFIED ENGLISH</span>
+            </div>
+            <div class="telem-divider"></div>
+            <div class="telem-block">
+              <span class="telem-number">3+ YRS</span>
+              <span class="telem-label" data-i18n="telem_lead">INTERNATIONAL LEADERSHIP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hud-card-wrapper" id="hud-card">
+            <!-- HUD Reticle Corners -->
+            <div class="reticle top-left"></div>
+            <div class="reticle top-right"></div>
+            <div class="reticle bottom-left"></div>
+            <div class="reticle bottom-right"></div>
+
+            <div class="hud-top-bar">
+              <span class="hud-indicator active"></span>
+              <span class="hud-tag">ID: VIOLETA_SANCHEZ // URJC_AI_2027</span>
+              <span class="hud-coords">40.4168° N, 3.7038° W</span>
+            </div>
+
+            <div class="hud-image-viewport">
+              <img src="assets/violeta-sanchez.jpg" alt="Violeta Sánchez" class="hud-image" fetchpriority="high">
+              <div class="scanlines-overlay"></div>
+              
+              <!-- Floating Tech Badges -->
+              <div class="tech-float-pill pill-top">
+                <span class="pill-dot purple"></span>
+                <span>NEURAL VISION &middot; CNN &middot; OPENCV</span>
+              </div>
+              <div class="tech-float-pill pill-bottom">
+                <span class="pill-dot cyan"></span>
+                <span>OPS COORDINATOR &middot; TAMWOOD INTL</span>
+              </div>
+            </div>
+
+            <div class="hud-bottom-bar">
+              <div class="hud-data-col">
+                <span class="hud-key">ROLE</span>
+                <span class="hud-val">AI Engineer &middot; URJC</span>
+              </div>
+              <div class="hud-data-col text-right">
+                <span class="hud-key">STATUS</span>
+                <span class="hud-val live">ACTIVE // AVAILABLE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Narrative Section: Core Architecture Pillars -->
+    <section class="section section-dark" id="about">
+      <div class="wrap">
+        <div class="tech-section-head">
+          <span class="section-code" data-i18n="about_sec_code">[01 // PERSPECTIVE &amp; ARCHITECTURE]</span>
+          <h2 class="section-title" data-i18n="about_title">
+            Built on mathematical rigor,<br>
+            <span class="tech-gradient">scaled through engineering and international execution.</span>
+          </h2>
+        </div>
+
+        <div class="architecture-grid">
+          
+          <div class="tech-card">
+            <div class="card-corner-tag">MODULE_01</div>
+            <div class="card-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+            </div>
+            <h3 class="card-heading" data-i18n="module_1_title">Artificial Intelligence &amp; Vision</h3>
+            <p class="card-copy" data-i18n="module_1_desc">
+              Designing, tuning, and validating Machine Learning models across Computer Vision and Natural Language Processing. Experience in feature engineering, CNN architectures, classification metrics, and data curation using Python, NumPy, Pandas, Scikit-learn, and OpenCV.
+            </p>
+            <div class="card-tech-chips">
+              <span>Machine Learning</span>
+              <span>OpenCV</span>
+              <span>Scikit-learn</span>
+              <span>NLP</span>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <div class="card-corner-tag">MODULE_02</div>
+            <div class="card-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            </div>
+            <h3 class="card-heading" data-i18n="module_2_title">High-Performance Algorithms &amp; Systems</h3>
+            <p class="card-copy" data-i18n="module_2_desc">
+              Strong grounding in algorithmic optimization, search paradigms (A*, IDA*, Genetic Algorithms), and object-oriented architectures in C++, Java, and Python. Experience containerizing backend services via Docker and building resilient REST APIs with Flask.
+            </p>
+            <div class="card-tech-chips">
+              <span>C++ &middot; Python</span>
+              <span>Heuristic Search</span>
+              <span>Docker</span>
+              <span>Flask APIs</span>
+            </div>
+          </div>
+
+          <div class="tech-card">
+            <div class="card-corner-tag">MODULE_03</div>
+            <div class="card-icon-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <h3 class="card-heading" data-i18n="module_3_title">International Operations &amp; Team Leadership</h3>
+            <p class="card-copy" data-i18n="module_3_desc">
+              Direct field management leading international teams across three consecutive summers in Toronto, Vancouver, and New York. Crisis response, logistical analytics in Microsoft Power BI and Excel, and seamless collaboration in bilingual environments (Spanish Native, C1 English).
+            </p>
+            <div class="card-tech-chips">
+              <span>Toronto &middot; Van &middot; NYC</span>
+              <span>Power BI</span>
+              <span>Crisis Resolution</span>
+              <span>C1 Bilingual</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive AI Laboratory / Playground -->
+    <section class="section section-playground" id="playground">
+      <div class="wrap">
+        <div class="tech-section-head">
+          <span class="section-code" data-i18n="lab_sec_code">[02 // INTERACTIVE INFERENCE LABORATORY]</span>
+          <h2 class="section-title" data-i18n="lab_title">
+            Live Model Playground<br>
+            <span class="tech-gradient">Simulate NLP, Computer Vision &amp; Heuristic Search in real time.</span>
+          </h2>
+        </div>
+
+        <div class="playground-console">
+          <div class="console-header">
+            <div class="console-dots">
+              <span class="c-dot red"></span>
+              <span class="c-dot yellow"></span>
+              <span class="c-dot green"></span>
+            </div>
+            <div class="console-title">
+              <code>violeta@urjc-ai: ~/inference-engine --interactive</code>
+            </div>
+            <div class="console-status">
+              <span class="status-indicator"></span>
+              <code>INFERENCE ENGINE: ONLINE</code>
+            </div>
+          </div>
+
+          <div class="console-body">
+            <!-- Mode Selector -->
+            <div class="lab-mode-selector">
+              <button class="lab-tab active" data-mode="nlp">
+                <span class="tab-idx">01</span>
+                <span data-i18n="lab_tab_nlp">NLP Sentiment &amp; Intent</span>
+              </button>
+              <button class="lab-tab" data-mode="cv">
+                <span class="tab-idx">02</span>
+                <span data-i18n="lab_tab_cv">Computer Vision Bounding Box</span>
+              </button>
+              <button class="lab-tab" data-mode="heuristic">
+                <span class="tab-idx">03</span>
+                <span data-i18n="lab_tab_heuristic">A* Route Optimization</span>
+              </button>
+            </div>
+
+            <!-- View 1: NLP Simulator -->
+            <div class="lab-view active" id="view-nlp">
+              <div class="lab-input-block">
+                <label class="lab-label" for="nlp-input" data-i18n="lab_nlp_label">INPUT TEXT FOR REAL-TIME VECTORIZATION &amp; CLASSIFICATION:</label>
+                <div class="preset-pills">
+                  <span class="preset-label" data-i18n="lab_preset_lbl">PRESETS:</span>
+                  <button class="preset-btn" data-preset="1" data-i18n="lab_preset_1" data-text="The international operations coordination in Toronto reduced logistics incidents to zero.">Camp Logistics (Positive)</button>
+                  <button class="preset-btn" data-preset="2" data-i18n="lab_preset_2" data-text="Flight arrivals were delayed due to severe weather, triggering real-time re-routing.">Incident Crisis (Alert)</button>
+                  <button class="preset-btn" data-preset="3" data-i18n="lab_preset_3" data-text="Implemented A* heuristic search with consistent Manhattan distance in C++.">Algorithms (Technical)</button>
+                </div>
+                <div class="input-with-btn">
+                  <input type="text" id="nlp-input" class="lab-input" value="The international operations coordination in Toronto reduced logistics incidents to zero.">
+                  <button id="btn-run-nlp" class="btn btn-cyber-sm" data-i18n="lab_btn_nlp">Execute Inference</button>
+                </div>
+              </div>
+
+              <div class="lab-output-grid">
+                <div class="output-stat-box">
+                  <span class="stat-title" data-i18n="lab_stat_intent">DETECTED INTENT</span>
+                  <span class="stat-big cyan" id="nlp-intent">OPERATIONAL_EXCELLENCE</span>
+                  <span class="stat-sub" id="nlp-tokens">11 tokens &middot; TF-IDF vector [1x512]</span>
+                </div>
+                <div class="output-stat-box">
+                  <span class="stat-title" data-i18n="lab_stat_conf">CONFIDENCE SCORE</span>
+                  <span class="stat-big emerald" id="nlp-confidence">98.6%</span>
+                  <div class="conf-bar-track">
+                    <div class="conf-bar-fill" id="nlp-bar" style="width: 98.6%"></div>
+                  </div>
+                </div>
+                <div class="output-stat-box">
+                  <span class="stat-title" data-i18n="lab_stat_latency">INFERENCE LATENCY</span>
+                  <span class="stat-big violet" id="nlp-latency">14.2 ms</span>
+                  <span class="stat-sub" data-i18n="lab_stat_sub_lat">Flask microservice benchmark</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- View 2: Computer Vision Simulator -->
+            <div class="lab-view" id="view-cv">
+              <div class="cv-demo-stage">
+                <div class="cv-canvas-wrapper">
+                  <div class="cv-frame-box" id="cv-frame">
+                    <div class="cv-overlay-grid"></div>
+                    <div class="cv-box box-1">
+                      <span class="cv-tag">PERSON : 0.98 [VIOLETA]</span>
+                    </div>
+                    <div class="cv-box box-2">
+                      <span class="cv-tag">BACKGROUND : MOUNTAINS 0.94</span>
+                    </div>
+                    <div class="cv-box box-3">
+                      <span class="cv-tag">CREDENTIALS : 0.96 [TAMWOOD]</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cv-meta-panel">
+                  <div class="meta-section">
+                    <span class="meta-k">BACKBONE:</span>
+                    <span class="meta-v" data-i18n="lab_cv_backbone">Custom CNN + OpenCV Frame Capture</span>
+                  </div>
+                  <div class="meta-section">
+                    <span class="meta-k">RESOLUTION:</span>
+                    <span class="meta-v" data-i18n="lab_cv_resolution">1920 &times; 1080 @ 38 FPS</span>
+                  </div>
+                  <div class="meta-section">
+                    <span class="meta-k">REGRESSION LOSS:</span>
+                    <span class="meta-v" data-i18n="lab_cv_loss">IoU Smooth L1 (0.014)</span>
+                  </div>
+                  <div class="meta-section">
+                    <span class="meta-k">TARGET IDENTIFIERS:</span>
+                    <span class="meta-v" data-i18n="lab_cv_targets">3 bounding boundaries locked</span>
+                  </div>
+                  <button id="cv-trigger-scan" class="btn btn-cyber-sm mt-3" data-i18n="lab_cv_btn">Re-Scan Visual Frame</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- View 3: Heuristic Search Simulator -->
+            <div class="lab-view" id="view-heuristic">
+              <div class="heuristic-demo-stage">
+                <div class="graph-nodes-display" id="graph-display">
+                  <!-- Nodes rendered by script.js -->
+                </div>
+                <div class="heuristic-metrics">
+                  <div class="meta-section">
+                    <span class="meta-k">ALGORITHM:</span>
+                    <span class="meta-v" data-i18n="lab_heuristic_algo">A* (Admissible Consistent Heuristic)</span>
+                  </div>
+                  <div class="meta-section">
+                    <span class="meta-k">NODES EXPANDED:</span>
+                    <span class="meta-v" id="nodes-expanded" data-i18n="lab_heuristic_nodes">8 / 24 total nodes</span>
+                  </div>
+                  <div class="meta-section">
+                    <span class="meta-k">PATH COST:</span>
+                    <span class="meta-v" id="path-cost" data-i18n="lab_heuristic_cost">Optimal (g(n) = 14.8)</span>
+                  </div>
+                  <div class="meta-section">
+                    <span class="meta-k">EXECUTION TIME:</span>
+                    <span class="meta-v" data-i18n="lab_heuristic_time">0.42 ms (C++ Implementation)</span>
+                  </div>
+                  <button id="btn-run-heuristic" class="btn btn-cyber-sm mt-3" data-i18n="lab_heuristic_btn">Recompute Optimal Route</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section (Cyber Timeline Ledger) -->
+    <section class="section section-dark" id="experience">
+      <div class="wrap">
+        <div class="tech-section-head">
+          <span class="section-code" data-i18n="exp_sec_code">[03 // EXPERIENCE &amp; OPERATIONS LOG]</span>
+          <h2 class="section-title" data-i18n="exp_title">
+            International Leadership &amp;<br>
+            <span class="tech-gradient">STEM Mentorship Records.</span>
+          </h2>
+        </div>
+
+        <div class="experience-split">
+          
+          <!-- Column 1: International Operations -->
+          <div class="exp-tech-col">
+            <div class="col-banner">
+              <span class="col-tag">TRACK_A</span>
+              <h3 data-i18n="exp_track_a">International Camp Operations (Canada &amp; USA)</h3>
+            </div>
+
+            <div class="cyber-timeline">
+              
+              <div class="cyber-item">
+                <div class="cyber-node"></div>
+                <div class="cyber-card">
+                  <div class="card-meta">
+                    <span class="loc-code">TORONTO, CA // 2026.06 &mdash; 2026.08</span>
+                    <span class="badge-role">LEADERSHIP</span>
+                  </div>
+                  <h4 class="card-role" data-i18n="exp_role_asst">Assistant Coordinator</h4>
+                  <span class="card-org">Tamwood Language Centres</span>
+                  <p class="card-desc" data-i18n="exp_toronto_desc">
+                    Directed daily camp logistics, international youth delegations, and counselor teams. Managed transportation grids, scheduled excursions, and conducted real-time crisis resolution. Leveraged <strong>Microsoft Power BI and Excel</strong> to optimize logistical data tracking and operations scheduling.
+                  </p>
+                  <div class="card-tags">
+                    <code>Power BI</code>
+                    <code>Operations Management</code>
+                    <code>Incident Resolution</code>
+                    <code>Multilingual Teams</code>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cyber-item">
+                <div class="cyber-node"></div>
+                <div class="cyber-card">
+                  <div class="card-meta">
+                    <span class="loc-code">VANCOUVER, CA // 2025.06 &mdash; 2025.08</span>
+                    <span class="badge-role">SUPERVISION</span>
+                  </div>
+                  <h4 class="card-role" data-i18n="exp_role_lead">Senior Counselor</h4>
+                  <span class="card-org">Tamwood Language Centres</span>
+                  <p class="card-desc" data-i18n="exp_vancouver_desc">
+                    Coordinated a multidisciplinary team of counselors, working closely with the camp central office to guarantee smooth daily operations, duty assignments, and the welfare of hundreds of international participants.
+                  </p>
+                  <div class="card-tags">
+                    <code>Team Supervision</code>
+                    <code>Operations</code>
+                    <code>Bilingual Communication</code>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cyber-item">
+                <div class="cyber-node"></div>
+                <div class="cyber-card">
+                  <div class="card-meta">
+                    <span class="loc-code">NEW YORK, USA // 2024.06 &mdash; 2024.07</span>
+                    <span class="badge-role">COORDINATION</span>
+                  </div>
+                  <h4 class="card-role" data-i18n="exp_role_stem">General Counselor</h4>
+                  <span class="card-org">Tamwood Language Centres</span>
+                  <p class="card-desc" data-i18n="exp_ny_desc">
+                    Facilitated intensive language immersion programs and cultural excursions across New York City for international youth, driving engagement and safety in high-density environments.
+                  </p>
+                  <div class="card-tags">
+                    <code>Cross-Cultural Mentorship</code>
+                    <code>City Logistics</code>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Column 2: STEM Teaching & Coaching -->
+          <div class="exp-tech-col">
+            <div class="col-banner">
+              <span class="col-tag">TRACK_B</span>
+              <h3 data-i18n="exp_track_b">Technical Instruction &amp; STEM Coaching (Madrid)</h3>
+            </div>
+
+            <div class="cyber-timeline">
+              
+              <div class="cyber-item">
+                <div class="cyber-node"></div>
+                <div class="cyber-card">
+                  <div class="card-meta">
+                    <span class="loc-code">MADRID, ES // 2025.10 &mdash; 2026.06</span>
+                    <span class="badge-role">STEM PEDAGOGY</span>
+                  </div>
+                  <h4 class="card-role" data-i18n="exp_role_stem">Technical Subjects Teacher</h4>
+                  <span class="card-org">Centro de Estudios 27 Letras</span>
+                  <p class="card-desc" data-i18n="exp_stem_desc">
+                    Provided advanced instruction in Mathematics and Physics to high school students preparing for university entrance exams, decomposing complex physical laws and analytical calculations into structured problem-solving patterns.
+                  </p>
+                  <div class="card-tags">
+                    <code>Mathematics</code>
+                    <code>Physics</code>
+                    <code>Analytical Frameworks</code>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cyber-item">
+                <div class="cyber-node"></div>
+                <div class="cyber-card">
+                  <div class="card-meta">
+                    <span class="loc-code">MADRID, ES // 2024.04 &mdash; 2026.01</span>
+                    <span class="badge-role">COACHING</span>
+                  </div>
+                  <h4 class="card-role" data-i18n="exp_role_skate">Academic Coach</h4>
+                  <span class="card-org">Cracks Academy</span>
+                  <p class="card-desc" data-i18n="exp_skate_desc">
+                    Delivered structured cognitive support, study organization methodologies, and productivity techniques for students, measurably accelerating academic performance and confidence.
+                  </p>
+                  <div class="card-tags">
+                    <code>Cognitive Coaching</code>
+                    <code>Study Methodologies</code>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cyber-item">
+                <div class="cyber-node"></div>
+                <div class="cyber-card">
+                  <div class="card-meta">
+                    <span class="loc-code">MADRID, ES // 2023.09 &mdash; 2025.06</span>
+                    <span class="badge-role">STRATEGY</span>
+                  </div>
+                  <h4 class="card-role">English &amp; Chess Teacher</h4>
+                  <span class="card-org">English Plus</span>
+                  <p class="card-desc">
+                    Taught early bilingual English language acquisition alongside strategic reasoning through Chess for primary students, cultivating tactical foresight and critical thinking.
+                  </p>
+                  <div class="card-tags">
+                    <code>Chess Strategy</code>
+                    <code>Early Language Immersion</code>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section section-darker" id="projects">
+      <div class="wrap">
+        <div class="projects-head-bar">
+          <div>
+            <span class="section-code" data-i18n="proj_sec_code">[04 // SELECTED CODE REPOSITORIES &amp; ARCHITECTURES]</span>
+            <h2 class="section-title" data-i18n="proj_title">
+              Engineering Projects &amp;<br>
+              <span class="tech-gradient">Applied AI Systems.</span>
+            </h2>
+          </div>
+
+          <div class="filter-hud" role="tablist">
+            <button class="filter-btn active" data-filter="all" data-i18n="filter_all">ALL [06]</button>
+            <button class="filter-btn" data-filter="ai" data-i18n="filter_ai">AI / ML [02]</button>
+            <button class="filter-btn" data-filter="algo" data-i18n="filter_algo">ALGORITHMS [01]</button>
+            <button class="filter-btn" data-filter="sys" data-i18n="filter_sys">SYSTEMS [03]</button>
+          </div>
+        </div>
+
+        <div class="projects-matrix">
+          
+          <!-- Project 01 -->
+          <article class="proj-card" data-category="ai">
+            <div class="proj-top">
+              <span class="proj-id">CASE_01 // COMPUTER_VISION</span>
+              <span class="proj-status-chip">94.2% ACCURACY</span>
+            </div>
+            <h3 class="proj-title" data-i18n="proj_1_title">Real-Time Object Detection &amp; Feature Tracking</h3>
+            <p class="proj-desc" data-i18n="proj_1_desc">
+              End-to-end computer vision pipeline for real-time visual recognition, boundary regression, and object classification utilizing convolutional architectures and OpenCV.
+            </p>
+            <div class="proj-stack">
+              <code>Python</code>
+              <code>OpenCV</code>
+              <code>CNN</code>
+              <code>NumPy</code>
+            </div>
+            <div class="proj-foot">
+              <span class="foot-metric">LATENCY: ~28ms @ 35 FPS</span>
+              <button class="proj-open-btn" onclick="showProjectModal('cv')" data-i18n="btn_spec">SPECIFICATION &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="proj-card" data-category="ai">
+            <div class="proj-top">
+              <span class="proj-id">CASE_02 // NLP_TEXT_MINING</span>
+              <span class="proj-status-chip">&lt;25ms INFERENCE</span>
+            </div>
+            <h3 class="proj-title" data-i18n="proj_2_title">Semantic Sentiment &amp; Intent Classification Engine</h3>
+            <p class="proj-desc" data-i18n="proj_2_desc">
+              Text classification service applying NLTK preprocessing, TF-IDF vectorization, and multi-class classification served through a containerized Flask REST API.
+            </p>
+            <div class="proj-stack">
+              <code>Python</code>
+              <code>NLTK</code>
+              <code>Scikit-learn</code>
+              <code>Flask API</code>
+            </div>
+            <div class="proj-foot">
+              <span class="foot-metric">MICROSERVICE: DOCKERIZED</span>
+              <button class="proj-open-btn" onclick="showProjectModal('nlp')" data-i18n="btn_spec">SPECIFICATION &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="proj-card" data-category="algo">
+            <div class="proj-top">
+              <span class="proj-id">CASE_03 // HEURISTIC_SEARCH</span>
+              <span class="proj-status-chip">OPTIMAL ROUTING</span>
+            </div>
+            <h3 class="proj-title" data-i18n="proj_3_title">Heuristic Search &amp; Route Optimization Engine</h3>
+            <p class="proj-desc" data-i18n="proj_3_desc">
+              High-performance algorithmic benchmark implementing A*, IDA*, and Genetic Algorithms applied to complex graph traversals and constraint satisfaction problems.
+            </p>
+            <div class="proj-stack">
+              <code>C++</code>
+              <code>Python</code>
+              <code>A* Algorithm</code>
+              <code>Graph Theory</code>
+            </div>
+            <div class="proj-foot">
+              <span class="foot-metric">PRUNED SPACE: &gt;60%</span>
+              <button class="proj-open-btn" onclick="showProjectModal('search')" data-i18n="btn_spec">SPECIFICATION &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="proj-card" data-category="sys">
+            <div class="proj-top">
+              <span class="proj-id">CASE_04 // DISTRIBUTED_IOT</span>
+              <span class="proj-status-chip">MQTT PROTOCOL</span>
+            </div>
+            <h3 class="proj-title" data-i18n="proj_4_title">Telemetry Sensor Broker &amp; Ingestion System</h3>
+            <p class="proj-desc" data-i18n="proj_4_desc">
+              Asynchronous IoT telemetry architecture utilizing the MQTT protocol for lightweight device messaging, backed by SQLite/SQL storage and containerized with Docker.
+            </p>
+            <div class="proj-stack">
+              <code>MQTT</code>
+              <code>Docker</code>
+              <code>Python</code>
+              <code>SQL</code>
+            </div>
+            <div class="proj-foot">
+              <span class="foot-metric">SCHEMA: NORMALIZED SQL</span>
+              <button class="proj-open-btn" onclick="showProjectModal('iot')" data-i18n="btn_spec">SPECIFICATION &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 05 -->
+          <article class="proj-card" data-category="sys">
+            <div class="proj-top">
+              <span class="proj-id">CASE_05 // INTERACTIVE_PHYSICS</span>
+              <span class="proj-status-chip">60 FPS NATIVE</span>
+            </div>
+            <h3 class="proj-title" data-i18n="proj_5_title">Interactive Mechanics &amp; Physics Prototype</h3>
+            <p class="proj-desc" data-i18n="proj_5_desc">
+              Real-time collision detection, impulse response, and hierarchical finite state machines built upon 3 years of game development training at Arcan Studios.
+            </p>
+            <div class="proj-stack">
+              <code>C++</code>
+              <code>Arcan Studios</code>
+              <code>2D Physics</code>
+              <code>State Machines</code>
+            </div>
+            <div class="proj-foot">
+              <span class="foot-metric">RUNTIME: C++ ZERO HEAP LOOP</span>
+              <button class="proj-open-btn" onclick="showProjectModal('game')" data-i18n="btn_spec">SPECIFICATION &rarr;</button>
+            </div>
+          </article>
+
+          <!-- Project 06 -->
+          <article class="proj-card" data-category="sys">
+            <div class="proj-top">
+              <span class="proj-id">CASE_06 // OPERATIONS_ANALYTICS</span>
+              <span class="proj-status-chip">POWER BI MODEL</span>
+            </div>
+            <h3 class="proj-title" data-i18n="proj_6_title">Tamwood Logistics &amp; Resource Model</h3>
+            <p class="proj-desc" data-i18n="proj_6_desc">
+              Consolidated operational models in Power BI and automated Excel workbooks managing participant flights, medical notices, and excursion capacity across Toronto, Vancouver, and NYC.
+            </p>
+            <div class="proj-stack">
+              <code>Power BI</code>
+              <code>Excel Advanced</code>
+              <code>Data Modeling</code>
+              <code>Operations</code>
+            </div>
+            <div class="proj-foot">
+              <span class="foot-metric">DISPATCH: 100% TIMELY</span>
+              <button class="proj-open-btn" onclick="showProjectModal('logistics')" data-i18n="btn_spec">SPECIFICATION &rarr;</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Stack Matrix -->
+    <section class="section section-dark" id="skills">
+      <div class="wrap">
+        <div class="tech-section-head">
+          <span class="section-code" data-i18n="skills_sec_code">[05 // TECHNICAL CAPABILITIES &amp; TOOLING]</span>
+          <h2 class="section-title">
+            <span data-i18n="skills_title">Skills &amp; Technology Matrix</span><br>
+            <span class="tech-gradient" data-i18n="skills_sub">Core stack applied across engineering projects.</span>
+          </h2>
+        </div>
+
+        <div class="skills-hud-grid">
+          
+          <div class="skill-hud-box">
+            <div class="hud-box-header">
+              <span class="box-idx">05.1</span>
+              <h4 data-i18n="skills_cat_1">Artificial Intelligence</h4>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Machine Learning (Supervised / Unsupervised)</span>
+                <code>SCIKIT-LEARN</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Computer Vision (Detection &amp; Tracking)</span>
+                <code>OPENCV / CNN</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 86%"></div></div>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Natural Language Processing (NLP)</span>
+                <code>NLTK / TF-IDF</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 84%"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-hud-box">
+            <div class="hud-box-header">
+              <span class="box-idx">05.2</span>
+              <h4 data-i18n="skills_cat_2">Algorithms &amp; Optimization</h4>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Heuristic Search (A*, IDA*, Branch &amp; Bound)</span>
+                <code>HEURISTICS</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 92%"></div></div>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Data Structures (Trees, Graphs, Hash Maps)</span>
+                <code>CORE CS</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 90%"></div></div>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Genetic Algorithms &amp; Simulated Annealing</span>
+                <code>OPTIMIZATION</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 82%"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-hud-box">
+            <div class="hud-box-header">
+              <span class="box-idx">05.3</span>
+              <h4 data-i18n="skills_cat_3">Programming Languages</h4>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Python (Data Science, AI &amp; Backend)</span>
+                <code>PRIMARY</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 94%"></div></div>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>C / C++ (High Performance &amp; Game Mechanics)</span>
+                <code>SYSTEMS</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 85%"></div></div>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Java &amp; SQL (Relational Databases &amp; OOP)</span>
+                <code>ENTERPRISE</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 82%"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-hud-box">
+            <div class="hud-box-header">
+              <span class="box-idx">05.4</span>
+              <h4 data-i18n="skills_cat_4">Frameworks &amp; DevOps</h4>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Docker Containerization &amp; Cloud Run Ready</span>
+                <code>CONTAINERS</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 88%"></div></div>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Flask REST APIs &amp; Microservices</span>
+                <code>SERVICES</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 86%"></div></div>
+            </div>
+            <div class="skill-entry">
+              <div class="skill-name-row">
+                <span>Git, GitHub &amp; CI/CD Workflows</span>
+                <code>VERSIONING</code>
+              </div>
+              <div class="meter-bar"><div class="meter-fill" style="width: 90%"></div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-darker" id="education">
+      <div class="wrap">
+        <div class="tech-section-head">
+          <span class="section-code" data-i18n="edu_sec_code">[06 // ACADEMIC RECORD &amp; CERTIFICATIONS]</span>
+          <h2 class="section-title">
+            <span data-i18n="edu_title">Education &amp; Credentials</span><br>
+            <span class="tech-gradient" data-i18n="edu_sub">Formal degrees, certifications, and specialized programs.</span>
+          </h2>
+        </div>
+
+        <div class="edu-tech-grid">
+          
+          <div class="edu-tech-card">
+            <div class="edu-time-badge" data-i18n="edu_badge_1">2023 &mdash; 2027 // CURRENT</div>
+            <h3 class="edu-title" data-i18n="edu_title_1">BSc in Artificial Intelligence Engineering</h3>
+            <span class="edu-campus" data-i18n="edu_campus_1">Rey Juan Carlos University (URJC) &middot; Madrid, Spain</span>
+            <p class="edu-body" data-i18n="edu_body_1">
+              Official university engineering degree focusing on Machine Learning, Deep Neural Networks, Computer Vision, Natural Language Processing, Autonomous Systems, Linear Algebra, Probability, and Algorithmic Complexity.
+            </p>
+            <div class="edu-chips">
+              <code>Machine Learning</code>
+              <code>Neural Networks</code>
+              <code>Computer Vision</code>
+              <code>Discrete Math</code>
+            </div>
+          </div>
+
+          <div class="edu-tech-card">
+            <div class="edu-time-badge" data-i18n="edu_badge_2">2018 &mdash; 2021 // 3-YEAR PROGRAM</div>
+            <h3 class="edu-title" data-i18n="edu_title_2">Game Development &amp; Design Program</h3>
+            <span class="edu-campus" data-i18n="edu_campus_2">Arcan Studios &middot; Madrid, Spain</span>
+            <p class="edu-body" data-i18n="edu_body_2">
+              Three years of intensive technical training covering game mechanics, 2D/3D mathematics, asset pipelines, C++ programming, real-time spatial calculations, and state machines.
+            </p>
+            <div class="edu-chips">
+              <code>Game Logic</code>
+              <code>C++</code>
+              <code>Physics Engines</code>
+              <code>State Machines</code>
+            </div>
+          </div>
+
+          <div class="edu-tech-card">
+            <div class="edu-time-badge" data-i18n="edu_badge_3">OFFICIAL CERTIFICATION</div>
+            <h3 class="edu-title" data-i18n="edu_title_3">Bilingual English &amp; Spanish Fluency</h3>
+            <span class="edu-campus" data-i18n="edu_campus_3">Official C1 English Certification &middot; Native Spanish</span>
+            <p class="edu-body" data-i18n="edu_body_3">
+              Full professional working proficiency proven across three years of operational camp leadership in Canada and the United States, as well as high-level STEM teaching in Madrid.
+            </p>
+            <div class="edu-chips">
+              <code>C1 English Certified</code>
+              <code>Spanish Native</code>
+              <code>International Ops</code>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Terminal Section -->
+    <section class="section section-terminal" id="contact">
+      <div class="wrap">
+        <div class="tech-section-head">
+          <span class="section-code" data-i18n="contact_sec_code">[07 // INITIATE TRANSMISSION]</span>
+          <h2 class="section-title">
+            <span data-i18n="contact_title">Let's build something remarkable.</span><br>
+            <span class="tech-gradient" data-i18n="contact_sub">Available for AI Engineering internships, projects &amp; conversations.</span>
+          </h2>
+        </div>
+
+        <div class="terminal-contact-card">
+          <div class="terminal-bar-top">
+            <div class="terminal-dot red"></div>
+            <div class="terminal-dot yellow"></div>
+            <div class="terminal-dot green"></div>
+            <span class="term-title">bash: violeta@cloudrun:~$ connect --direct</span>
+          </div>
+
+          <div class="terminal-inner">
+            <p class="term-intro" data-i18n="contact_intro">
+              // Direct communication lines open. Click to copy email or connect via professional platforms:
+            </p>
+
+            <div class="terminal-channels">
+              <button class="channel-btn" id="contact-copy-btn" data-email="violetaolivencia@gmail.com" type="button">
+                <div class="channel-left">
+                  <span class="channel-protocol">PROTOCOL: SMTP / EMAIL</span>
+                  <span class="channel-value">violetaolivencia@gmail.com</span>
+                </div>
+                <span class="channel-action" data-i18n="contact_copy_action">COPY [CLIPBOARD] &rarr;</span>
+              </button>
+
+              <a href="https://www.linkedin.com/in/violetasanchezolivencia/" target="_blank" rel="noopener noreferrer" class="channel-btn">
+                <div class="channel-left">
+                  <span class="channel-protocol">NETWORK: LINKEDIN</span>
+                  <span class="channel-value">linkedin.com/in/violetasanchezolivencia</span>
+                </div>
+                <span class="channel-action" data-i18n="contact_connect_action">CONNECT &nearr;</span>
+              </a>
+
+              <a href="tel:+34644904605" class="channel-btn">
+                <div class="channel-left">
+                  <span class="channel-protocol">DIRECT: VOICE / WHATSAPP</span>
+                  <span class="channel-value">(+34) 644 904 605</span>
+                </div>
+                <span class="channel-action" data-i18n="contact_dial_action">DIAL &nearr;</span>
+              </a>
+            </div>
+
+            <div class="terminal-status-footer">
+              <div class="clock-display">
+                <span class="clock-live-dot"></span>
+                <span>MADRID_CET: <strong id="live-clock">--:--:--</strong></span>
+              </div>
+              <a href="#top" class="term-back-top">
+                <span data-i18n="contact_return_top">RETURN_TO_TOP</span>
+                <span>&uarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div id="project-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-window">
+      <div class="modal-hud-header">
+        <span class="modal-hud-tag" id="modal-tag">SPECIFICATION</span>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close dialog" data-i18n="modal_close_btn">[ESC / CLOSE]</button>
+      </div>
+      <div id="modal-content" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap footer-wrap">
+      <div class="footer-left">
+        <span class="footer-code">VS</span>
+        <span class="footer-copy">&copy; <span id="current-year">2026</span> Violeta Sánchez &middot; <span data-i18n="footer_rights">All rights reserved.</span></span>
+      </div>
+      <div class="footer-center">
+        <span data-i18n="footer_tagline">Designed &amp; engineered with precision.</span>
+      </div>
+      <div class="footer-right">
+        <a href="https://www.linkedin.com/in/violetasanchezolivencia/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:violetaolivencia@gmail.com">Email</a>
+        <a href="#top" data-i18n="footer_top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

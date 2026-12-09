@@ -1,0 +1,6 @@
+.gcloudignore
+.git
+.gitignore
+.system_generated/
+*.md
+!README.md
